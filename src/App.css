@@ -1,0 +1,38 @@
+.div-header {
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid transparent;
+}
+
+
+.top-navgation {
+
+  border: 1px solid blue;
+
+}
+.top-navgation ul {
+
+  display: flex;
+  gap: 20px;
+}
+
+
+.div-logo {
+  margin-top: 5px;
+  border: 1px solid red;
+  height: 70px;
+  width: 500px;
+}
+
+.div-logo .Logo {
+  align-items: center;
+  text-align: center;
+  color: white;
+  margin-right: 70px;
+  font-size: 50px;
+}
+
+
+
